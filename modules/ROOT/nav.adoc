@@ -1,0 +1,13 @@
+* Das ist die oberste Ebene der Navigation
+** Jetzt sind wir schon eine Ebene tiefer
+*** xref:index.adoc[Man kann auch Seiten verlinken]
+* Ein weiterer Ordner mit allen Seiten verlinkt
+** xref:seite-1.adoc[Seite 1]
+** xref:seite-2.adoc[Seite 2]  
+** xref:index.adoc[Gesamtseite]
+* Mehr Links
+** ohne Inhalt
+* und noch mehr
+** ohne Inhalt
+* ...
+** ...

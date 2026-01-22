@@ -1,0 +1,30 @@
+= Willkommen auf der Startseite
+:toc: auto
+:imagesdir: ../images
+
+== Einleitung
+Dies ist die Hauptseite. Sie demonstriert verschiedene Antora-Funktionen.
+
+== 1. Ein Diagramm anzeigen
+Antora sucht automatisch im `images`-Ordner nach der Datei.
+
+.Ein schönes Testdiagramm
+image::Diagramm-1.drawio.png[Ein einfaches Diagramm, 400, 300]
+
+== 2. Verlinkung (Link)
+Hier verweisen wir auf eine andere Seite. Der Nutzer muss klicken.
+
+* xref:seite-1.adoc[Gehe zu Seite 1]
+
+== 3. Einbindung (Include)
+Der folgende Inhalt liegt eigentlich in der Datei `seite-2.adoc`, wird aber hier direkt angezeigt.
+
+---
+// Das 'leveloffset=+1' sorgt dafür, dass die Überschriften von Seite 2
+// hier eine Ebene tiefer rutschen (aus h1 wird h2), damit die Struktur passt.
+include::seite-2.adoc[leveloffset=+1]
+
+---
+
+== Abschluss
+Hier endet die Startseite.

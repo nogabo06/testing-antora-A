@@ -1,0 +1,7 @@
+= Seite 1
+
+Dies ist eine eigenständige Seite.
+
+Du bist hier gelandet, weil du auf der Startseite auf den Link geklickt hast.
+
+xref:index.adoc[< Zurück zur Startseite]
