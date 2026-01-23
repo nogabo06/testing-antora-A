@@ -3,6 +3,7 @@
 :imagesdir: ../images
 
 == Einleitung
+HALLO UND HERZLICH WILKOMMEN AUF DIESER SEITE.
 HIER IST WAS ANDERS!
 Dies ist die Hauptseite. Sie demonstriert verschiedene Antora-Funktionen.
 

@@ -1,5 +1,7 @@
 = Inhalt von Seite 2
 
+HALLO
+
 Das ist der Text aus Seite 2. ANDERS
 
 Da diese Seite per "Include" in die Startseite eingebunden wurde, liest du diesen Text dort direkt, ohne geklickt zu haben.
