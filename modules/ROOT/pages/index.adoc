@@ -3,6 +3,7 @@
 :imagesdir: ../images
 
 == Einleitung
+HIER IST WAS ANDERS!
 Dies ist die Hauptseite. Sie demonstriert verschiedene Antora-Funktionen.
 
 == 1. Ein Diagramm anzeigen
